@@ -38,6 +38,7 @@
     "globals": "^16.0.0",
     "less": "^4.2.2",
     "less-loader": "^12.2.0",
+    "terser": "^5.47.1",
     "vite": "^6.2.1",
     "vite-plugin-svg-icons": "^2.0.1",
     "vite-plugin-vue-devtools": "^7.7.2"
