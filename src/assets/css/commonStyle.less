@@ -1,0 +1,48 @@
+.normal-wrap {
+    height: calc(100vh - 140px);
+    padding: 16px;
+    background-color: #fff;
+    box-sizing: border-box;
+}
+
+.search-unit-wrap {
+    display: flex;
+    justify-content: space-between;
+    min-height: 32px;
+
+    .left-part {
+        .name, .input, .search-input {
+            display: inline-block;
+            margin-bottom: 12px;
+            vertical-align: middle;
+        }
+
+        .name {
+            font-size: @text;
+        }
+
+        .input, .search-input {
+            width: 180px;
+            height: 32px;
+            margin-right: 10px;
+            .el-input__prefix, .el-input__suffix {
+                line-height: 1.7;
+            }
+        }
+        .search-input {
+            height: 32px;
+        }
+        .date-input {
+            width: 250px;
+            margin-bottom: 12px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+    }
+
+    .right-part {
+    }
+    .operation-btn {
+        margin-bottom: 12px;
+    }
+}

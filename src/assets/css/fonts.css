@@ -1,0 +1,6 @@
+@font-face {
+    font-family: 'LCD';
+    src: url("../font/LCD/LCD.otf") format('otf'),
+    url("../font/LCD/LCD.ttf") format('truetype'),
+    url("../font/LCD/LCD.woff") format('woff');
+}
