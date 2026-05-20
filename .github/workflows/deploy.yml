@@ -33,7 +33,7 @@ jobs:
         uses: easingthemes/ssh-deploy@main
         env:
           SSH_PRIVATE_KEY: ${{ secrets.SERVER_SSH_KEY }}
-          ARGS: "-rltgoDzvO --delete" # rsync 的参数，确保同步并删除服务器上多余的文件
+          ARGS: "-rlgoDzvO --delete" # 移除了 -t 参数，防止 rsync 尝试修改服务器上的文件/文件夹属组而报错
           SOURCE: "dist/"             # 本地要上传的文件夹（Vue/React 默认是 dist）
           REMOTE_HOST: ${{ secrets.SERVER_HOST }}
           REMOTE_USER: ${{ secrets.SERVER_USER }}
